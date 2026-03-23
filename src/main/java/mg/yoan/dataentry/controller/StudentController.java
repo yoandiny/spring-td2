@@ -7,5 +7,7 @@ import org.springframework.web.bind.annotation.RestController;
 public class StudentController {
 
     @PostMapping("/students")
-    public String students(){}
+    public String students(){
+
+    }
 }
